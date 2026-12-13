@@ -47,7 +47,7 @@
 - **Mainnet Adoption:** **141 minted SEP-0050 `.xlm` NFTs** across **44 unique Stellar wallets** (43 community wallets holding 135 domains; admin holds 2), **33 SEP-0050 PFP NFTs**, and **12 active mainnet Soroban contracts** (Registry: [`CCHHGIOBKTFUS4XFJ3VGPOHT3ZWT3NYMFBPA6RFXFHM62Y6R4SG7CK2U`](https://stellar.expert/explorer/public/contract/CCHHGIOBKTFUS4XFJ3VGPOHT3ZWT3NYMFBPA6RFXFHM62Y6R4SG7CK2U))
 - **Live `SEP-0001` / `SEP-0002` Standards & Resolving User Sites:**
   - `stellar.toml`: https://xlm.domains/.well-known/stellar.toml
-  - Live `.xlm` user sites & bidirectional federation: https://john.xlm.domains ([federation](https://api.xlm.domains/federation?q=john*xlm.domains&type=name)) · https://stickybuzzard.xlm.domains ([federation](https://api.xlm.domains/federation?q=stickybuzzard*xlm.domains&type=name))
+  - Live `.xlm` sites & bidirectional federation: https://john.xlm.domains ([federation](https://api.xlm.domains/federation?q=john*xlm.domains&type=name)) · https://domains.xlm.domains ([federation](https://api.xlm.domains/federation?q=domains*xlm.domains&type=name)) · `scopuly*xlm.domains` ([federation](https://api.xlm.domains/federation?q=scopuly*xlm.domains&type=name))
 - **Developer & AI Agent Tooling:** **72 live MCP tools** ([`mcp.json`](https://xlm.domains/mcp.json)), machine-readable docs ([`llms.txt`](https://xlm.domains/llms.txt)), developer docs ([`xlm.domains/docs`](https://xlm.domains/docs)), client SDK & widgets ([`sdk.js`](https://xlm.domains/sdk.js), [`xlm-widgets.js`](https://xlm.domains/embed/xlm-widgets.js)), and [2026 Year in Review](https://xlm.domains/blog#2026-year-in-review)
 - **Active Public Community Channels:**
   - **Verified X (`349` posts since April 2026):** https://x.com/xlmdomains
